@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Next.js
+my-blog/.next/
+my-blog/out/
+
+# Build
+my-blog/build/
+
+# Env
+.env*
+!.env.example
+
+# Misc
+.DS_Store
+*.log
+.vercel
